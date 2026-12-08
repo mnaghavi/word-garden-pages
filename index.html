@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow">
+<title>Home · Word Garden</title>
+<style>
+:root { --ink: #2b5742; --paper: #fffaeb; --ground: #f2f5ed; --line: #dfe6d6; --accent: #3f8c59; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink);
+       font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+.mark { width: 44px; height: 44px; border-radius: 50%; background: #e2554b; position: relative; flex: none; }
+.mark::before { content: ""; position: absolute; left: 21px; top: 6px; width: 2px; height: 32px; background: #6b1f1a; }
+.mark::after { content: ""; position: absolute; left: 10px; top: 14px; width: 8px; height: 8px; border-radius: 50%;
+               background: #6b1f1a; box-shadow: 16px 0 #6b1f1a, 3px 12px #6b1f1a, 13px 12px #6b1f1a; }
+.brand { font-weight: 800; font-size: 20px; }
+.brand span { font-weight: 600; opacity: .7; margin-left: 6px; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 26px; }
+nav a { padding: 6px 14px; border-radius: 999px; background: var(--paper); border: 1px solid var(--line);
+        color: var(--ink); text-decoration: none; font-weight: 600; font-size: 15px; }
+nav a[aria-current] { background: #cdebb0; }
+h1 { font-size: 34px; line-height: 1.2; margin: 0 0 6px; }
+.updated { opacity: .7; margin: 0 0 22px; }
+section { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 18px 22px; margin: 0 0 14px; }
+h2 { font-size: 20px; margin: 0 0 6px; }
+p { margin: 0 0 8px; }
+p:last-child { margin-bottom: 0; }
+a { color: var(--accent); }
+footer { margin-top: 30px; font-size: 14px; opacity: .7; }
+</style>
+</head>
+<body>
+<main>
+<header><div class="mark" aria-hidden="true"></div><div class="brand">Word Garden <span lang="fa" dir="rtl">باغِ واژه‌ها</span></div></header>
+<nav aria-label="Pages"><a href="index.html" aria-current="page">Word Garden</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+<h1>Word Garden</h1>
+<p class="updated">A Farsi word game for children aged 2 to 6.</p>
+<section><h2>Every touch speaks Farsi</h2><p>Children feed friends, sort fish into bowls, ride a color train, play a piano and color pictures, and hear a Farsi word with every touch: «سیب!», «ماهیِ قرمز!», «گربه! میو میو!».</p></section>
+<section><h2>Made for little ones and their grown-ups</h2><p>No ads, no accounts, no tracking. Purchases and settings sit behind a parent gate. <a href="privacy.html">Privacy policy</a> · <a href="support.html">Support</a></p></section>
+
+<footer>Word Garden is a Farsi word game for children aged 2 to 6. This site has no cookies, no scripts and no tracking.</footer>
+</main>
+</body>
+</html>
