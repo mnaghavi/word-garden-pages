@@ -2,53 +2,244 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="index, follow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy policy · Word Garden</title>
+<meta name="description" content="Word Garden collects no personal information. No ads, no analytics, no accounts.">
+<meta name="theme-color" content="#fffaf0">
+<link rel="canonical" href="https://mnaghavi.github.io/word-garden-pages/privacy.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Word Garden">
+<meta property="og:title" content="Privacy policy · Word Garden">
+<meta property="og:description" content="Word Garden collects no personal information. No ads, no analytics, no accounts.">
+<meta property="og:image" content="https://mnaghavi.github.io/word-garden-pages/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-:root { --ink: #2b5742; --paper: #fffaeb; --ground: #f2f5ed; --line: #dfe6d6; --accent: #3f8c59; }
+:root {
+  color-scheme: light;
+  --ink: #23503b; --ink-soft: #4c6f5e; --cream: #fffaf0; --paper: #ffffff; --ground: #f6f3e8;
+  --sky: #dcf0fb; --leaf: #3f9a5c; --leaf-dark: #2c7a46; --tomato: #ec5b43; --sun: #f6c445;
+  --berry: #8a62d6; --sea: #2f9fb0; --line: rgba(35, 80, 59, .12);
+  --shadow: 0 18px 40px -18px rgba(35, 80, 59, .35); --radius: 28px;
+  --round: ui-rounded, "SF Pro Rounded", "Nunito", "Varela Round", "Arial Rounded MT Bold", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --text: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --fa: "Vazirmatn", "SF Arabic", "Geeza Pro", "Noto Naskh Arabic", Tahoma, sans-serif;
+}
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--ground); color: var(--ink);
-       font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
-header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
-.mark { width: 44px; height: 44px; border-radius: 50%; background: #e2554b; position: relative; flex: none; }
-.mark::before { content: ""; position: absolute; left: 21px; top: 6px; width: 2px; height: 32px; background: #6b1f1a; }
-.mark::after { content: ""; position: absolute; left: 10px; top: 14px; width: 8px; height: 8px; border-radius: 50%;
-               background: #6b1f1a; box-shadow: 16px 0 #6b1f1a, 3px 12px #6b1f1a, 13px 12px #6b1f1a; }
-.brand { font-weight: 800; font-size: 20px; }
-.brand span { font-weight: 600; opacity: .7; margin-left: 6px; }
-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 26px; }
-nav a { padding: 6px 14px; border-radius: 999px; background: var(--paper); border: 1px solid var(--line);
-        color: var(--ink); text-decoration: none; font-weight: 600; font-size: 15px; }
-nav a[aria-current] { background: #cdebb0; }
-h1 { font-size: 34px; line-height: 1.2; margin: 0 0 6px; }
-.updated { opacity: .7; margin: 0 0 22px; }
-section { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 18px 22px; margin: 0 0 14px; }
-h2 { font-size: 20px; margin: 0 0 6px; }
-p { margin: 0 0 8px; }
-p:last-child { margin-bottom: 0; }
-a { color: var(--accent); }
-footer { margin-top: 30px; font-size: 14px; opacity: .7; }
+html { scroll-behavior: smooth; overflow-x: clip; }
+body { margin: 0; overflow-x: clip; background: var(--ground); color: var(--ink); font: 17px/1.65 var(--text); -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--leaf-dark); text-underline-offset: 3px; }
+[lang="fa"] { font-family: var(--fa); }
+.wrap { width: min(1160px, 100% - 40px); margin-inline: auto; }
+h1, h2, h3, .brand, .btn, .chip, .eyebrow, nav a { font-family: var(--round); }
+h1 { font-size: clamp(40px, 6vw, 72px); line-height: 1.02; letter-spacing: -.02em; margin: 0 0 18px; font-weight: 800; }
+h2 { font-size: clamp(30px, 4vw, 46px); line-height: 1.08; letter-spacing: -.015em; margin: 0 0 14px; font-weight: 800; }
+h3 { font-size: 22px; line-height: 1.2; margin: 0 0 6px; font-weight: 800; }
+p { margin: 0 0 12px; }
+.lead { font-size: clamp(18px, 2vw, 21px); color: var(--ink-soft); max-width: 34em; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14px; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--leaf-dark); background: #e4f3dc; padding: 7px 14px; border-radius: 999px; margin-bottom: 18px; }
+.pop { color: var(--tomato); position: relative; white-space: nowrap; }
+.pop::after { content: ""; position: absolute; left: -2%; right: -2%; bottom: .06em; height: .2em; background: var(--sun); opacity: .55; border-radius: 99px; z-index: -1; }
+
+/* Top bar */
+.top { position: sticky; top: 0; z-index: 10; backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px);
+  background: rgba(255, 250, 240, .82); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 18px; min-height: 72px; flex-wrap: wrap; padding-block: 8px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 22px; color: var(--ink); text-decoration: none; }
+.brand img { width: 46px; height: 46px; object-fit: contain; transition: transform .4s cubic-bezier(.3, 1.6, .5, 1); }
+.brand:hover img { transform: rotate(-12deg) scale(1.08); }
+.brand small { font: 600 17px var(--fa); color: var(--ink-soft); }
+nav { display: flex; gap: 4px; margin-left: auto; flex-wrap: wrap; }
+nav a { text-decoration: none; color: var(--ink); font-weight: 700; padding: 9px 16px; border-radius: 999px; }
+nav a:hover { background: #eef5e6; }
+nav a[aria-current] { background: var(--ink); color: var(--cream); }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 17px; padding: 15px 24px; border-radius: 999px;
+  text-decoration: none; border: 0; transition: transform .2s, box-shadow .2s; }
+.btn:hover { transform: translateY(-2px); }
+.btn-dark { background: var(--ink); color: var(--cream); box-shadow: 0 10px 24px -12px rgba(35, 80, 59, .8); }
+.btn-soft { background: var(--paper); color: var(--ink); box-shadow: inset 0 0 0 2px var(--line); }
+.btn .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--sun); box-shadow: 0 0 0 4px rgba(246, 196, 69, .3); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+
+/* Hero */
+.hero { position: relative; overflow: hidden; background: linear-gradient(180deg, #d5eefb 0%, #eef8fb 55%, var(--ground) 100%); }
+.hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center; padding-block: 64px 90px; }
+.hero-art { position: relative; aspect-ratio: 1 / 1; }
+.hero-art .garden { position: absolute; inset: 6% 2% 4%; border-radius: 44% 56% 48% 52% / 52% 44% 56% 48%;
+  background: url(assets/garden.webp) center / cover; box-shadow: var(--shadow); }
+.hero-art .kid { position: absolute; bottom: 4%; filter: drop-shadow(0 16px 14px rgba(35, 80, 59, .22)); }
+.hero-art .boy { left: 16%; height: 76%; }
+.hero-art .girl { right: 15%; height: 72%; }
+.hero-art .bug { position: absolute; width: 30%; top: 0; left: 40%; animation: hover 5s ease-in-out infinite; }
+.hero-art .sunny { position: absolute; width: 17%; top: 4%; right: 4%; animation: spin 26s linear infinite; }
+.bubble { position: absolute; font: 800 clamp(18px, 2.2vw, 26px)/1 var(--fa); background: var(--paper); color: var(--ink);
+  padding: 12px 18px 14px; border-radius: 22px; box-shadow: var(--shadow); animation: bob 4s ease-in-out infinite; }
+.bubble::after { content: ""; position: absolute; width: 16px; height: 16px; background: inherit; bottom: -6px; transform: rotate(45deg); }
+.bubble.b1 { top: 22%; left: 2%; animation-delay: -.6s; } .bubble.b1::after { right: 24px; }
+.bubble.b2 { top: 34%; right: 0; color: var(--tomato); animation-delay: -1.8s; } .bubble.b2::after { left: 24px; }
+.bubble.b3 { bottom: 30%; left: 40%; color: var(--berry); animation-delay: -3s; font-size: clamp(16px, 1.8vw, 21px); } .bubble.b3::after { left: 20px; }
+.cloud { position: absolute; z-index: 0; opacity: .85; pointer-events: none; animation: drift 60s linear infinite; }
+.cloud.c1 { width: 220px; top: 40px; left: -240px; } .cloud.c2 { width: 150px; top: 180px; left: -160px; animation-duration: 85s; animation-delay: -40s; }
+.hill { position: absolute; left: 0; right: 0; bottom: -1px; height: 80px; color: var(--ground); }
+.hill svg { width: 100%; height: 100%; display: block; }
+
+/* Word ribbon */
+.ribbon-wrap { overflow: hidden; padding-block: 18px; margin-top: -28px; position: relative; z-index: 2; }
+.ribbon { background: var(--ink); color: var(--cream); overflow: hidden; padding-block: 16px; transform: rotate(-1.2deg); margin-inline: -30px; }
+.ribbon .track { display: flex; gap: 46px; width: max-content; animation: slide 40s linear infinite; }
+.ribbon span { font: 800 24px/1.2 var(--fa); white-space: nowrap; display: inline-flex; align-items: baseline; gap: 10px; }
+.ribbon em { font: 600 14px var(--text); font-style: normal; opacity: .65; letter-spacing: .04em; text-transform: uppercase; }
+.ribbon b { color: var(--sun); font-weight: 800; }
+
+/* Sections */
+.band { padding-block: 96px; }
+.band.cream { background: var(--cream); }
+.head { max-width: 680px; margin-bottom: 44px; }
+.head.center { margin-inline: auto; text-align: center; }
+.grid { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.grid.games { grid-template-columns: repeat(3, 1fr); }
+.card { background: var(--paper); border-radius: var(--radius); padding: 26px; box-shadow: 0 1px 0 var(--line), var(--shadow); position: relative;
+  transition: transform .35s cubic-bezier(.3, 1.5, .5, 1); }
+.game:hover { transform: translateY(-6px) rotate(-.6deg); }
+.game:nth-child(even):hover { transform: translateY(-6px) rotate(.6deg); }
+.game .art { aspect-ratio: 1 / 1; border-radius: 22px; margin: -6px -6px 18px; display: grid; place-items: center; }
+.game .art img { width: 78%; height: auto; transition: transform .45s cubic-bezier(.3, 1.6, .5, 1); }
+.game:hover .art img { transform: scale(1.07) rotate(-3deg); }
+.t1 { background: #ddf1fb; } .t2 { background: #fde9d8; } .t3 { background: #fde2e2; } .t4 { background: #fff2c9; } .t5 { background: #e3f4da; } .t6 { background: #ece4fb; }
+.chip { display: inline-block; font: 800 17px/1 var(--fa); padding: 9px 14px 11px; border-radius: 999px; background: var(--cream); color: var(--ink);
+  box-shadow: inset 0 0 0 2px var(--line); margin-top: 6px; }
+.muted { color: var(--ink-soft); }
+
+.steps { counter-reset: step; }
+.step { padding-top: 70px; }
+.step::before { counter-increment: step; content: counter(step); position: absolute; top: 22px; left: 26px; width: 40px; height: 40px;
+  border-radius: 50%; display: grid; place-items: center; font: 800 20px var(--round); color: var(--paper); background: var(--leaf); }
+.step:nth-child(2)::before { background: var(--tomato); } .step:nth-child(3)::before { background: var(--berry); }
+.ladder { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; direction: rtl; justify-content: flex-end; }
+.ladder .chip { margin: 0; } .ladder i { font-style: normal; color: var(--ink-soft); }
+
+.family { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.family .photo { border-radius: 36px; overflow: hidden; box-shadow: var(--shadow); transform: rotate(1.5deg); }
+.family .photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.promises { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 26px; }
+.promise { display: flex; gap: 12px; align-items: flex-start; background: var(--paper); border-radius: 20px; padding: 16px; box-shadow: 0 1px 0 var(--line); }
+.promise .ico { flex: none; width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; font-size: 20px; }
+.promise b { display: block; font-family: var(--round); font-size: 17px; }
+.promise span { font-size: 15px; color: var(--ink-soft); line-height: 1.45; }
+
+.cta { position: relative; overflow: hidden; border-radius: 40px; background: linear-gradient(135deg, #ffe08a, #ffc6a8 55%, #ffb3c4);
+  padding: 56px; display: grid; grid-template-columns: 1fr auto; gap: 30px; align-items: center; }
+.cta img { width: 230px; animation: hover 5s ease-in-out infinite; }
+.cta h2 { margin-bottom: 8px; }
+
+/* Page hero (privacy, support) */
+.page-hero { background: linear-gradient(180deg, #e4f4dc, var(--ground)); padding-block: 56px 30px; overflow: hidden; }
+.page-hero .wrap { display: grid; grid-template-columns: 1fr 260px; gap: 30px; align-items: center; }
+.page-hero img { width: 260px; animation: hover 5s ease-in-out infinite; }
+.page-hero h1 { font-size: clamp(36px, 5vw, 58px); }
+.glance { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.glance span { font: 800 15px var(--round); background: var(--paper); padding: 10px 16px; border-radius: 999px; box-shadow: 0 1px 0 var(--line), 0 8px 20px -14px rgba(35, 80, 59, .5); }
+.glance span::before { content: "✓"; color: var(--leaf); margin-right: 8px; }
+
+.doc { display: grid; grid-template-columns: 240px 1fr; gap: 40px; padding-block: 30px 90px; align-items: start; }
+.toc { position: sticky; top: 100px; background: var(--paper); border-radius: 24px; padding: 18px; box-shadow: 0 1px 0 var(--line); }
+.toc b { display: block; font: 800 13px var(--round); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); margin: 4px 8px 8px; }
+.toc a { display: block; text-decoration: none; color: var(--ink); font-weight: 600; padding: 7px 10px; border-radius: 12px; font-size: 15px; }
+.toc a:hover { background: #eef5e6; }
+.doc article { display: grid; gap: 16px; }
+.doc section { background: var(--paper); border-radius: 26px; padding: 26px 30px; box-shadow: 0 1px 0 var(--line); scroll-margin-top: 100px; }
+.doc section h2 { font-size: 24px; display: flex; align-items: center; gap: 12px; }
+.doc section h2 .n { flex: none; width: 34px; height: 34px; border-radius: 11px; background: #e4f3dc; color: var(--leaf-dark); display: grid; place-items: center; font-size: 16px; }
+.doc section p:last-child { margin: 0; }
+
+.help { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-block: 6px 34px; }
+.help .card h3 { display: flex; align-items: center; gap: 10px; }
+.faq { display: grid; gap: 12px; padding-bottom: 90px; }
+details { background: var(--paper); border-radius: 22px; box-shadow: 0 1px 0 var(--line); overflow: hidden; }
+summary { cursor: pointer; list-style: none; padding: 20px 24px; font: 800 19px var(--round); display: flex; justify-content: space-between; gap: 16px; align-items: center; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; flex: none; width: 34px; height: 34px; border-radius: 50%; background: #eef5e6; display: grid; place-items: center;
+  font-size: 22px; transition: transform .25s; }
+details[open] summary::after { transform: rotate(45deg); background: var(--sun); }
+details .body { padding: 0 24px 22px; color: var(--ink-soft); }
+
+/* Footer */
+footer { background: var(--ink); color: #dfeee3; position: relative; margin-top: 40px; }
+footer .grass { position: absolute; top: -38px; left: 0; right: 0; height: 40px; color: var(--ink); }
+footer .grass svg { width: 100%; height: 100%; display: block; }
+footer .wrap { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 30px; padding-block: 50px 26px; }
+footer h4 { font: 800 14px var(--round); letter-spacing: .08em; text-transform: uppercase; color: var(--sun); margin: 6px 0 12px; }
+footer a { color: #f1f8f3; text-decoration: none; display: block; padding: 3px 0; }
+footer a:hover { text-decoration: underline; }
+footer .brand { color: var(--cream); }
+footer .fine { grid-column: 1 / -1; border-top: 1px solid rgba(255, 255, 255, .14); padding-top: 18px; font-size: 14px; opacity: .75; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+@keyframes hover { 50% { transform: translateY(-14px) rotate(-3deg); } }
+@keyframes bob { 50% { transform: translateY(-8px); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes drift { to { transform: translateX(calc(100vw + 500px)); } }
+@keyframes slide { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+
+@media (max-width: 900px) {
+  .hero .wrap, .family, .cta, .page-hero .wrap, .doc, .help { grid-template-columns: 1fr; }
+  .grid.games { grid-template-columns: repeat(2, 1fr); }
+  .hero .wrap { padding-block: 34px 80px; }
+  .hero-art { max-width: 520px; width: 100%; margin-inline: auto; }
+  .page-hero img { width: 170px; justify-self: center; grid-row: 1; }
+  .toc { position: static; }
+  .cta { padding: 36px 28px; text-align: center; } .cta img { margin-inline: auto; width: 170px; grid-row: 1; } .cta .actions { justify-content: center; }
+  footer .wrap { grid-template-columns: 1fr 1fr; } footer .about { grid-column: 1 / -1; }
+}
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  .band { padding-block: 70px; }
+  .promises, .grid.games { grid-template-columns: 1fr; }
+  nav { margin-left: 0; width: 100%; } nav a { padding: 8px 13px; }
+  .doc section { padding: 22px; }
+}
 </style>
 </head>
 <body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/ladybug-wave.webp" alt="" width="46" height="46">Word Garden <small lang="fa" dir="rtl">باغِ واژه‌ها</small></a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy</a><a href="support.html">Support</a></nav>
+</div></header>
 <main>
-<header><div class="mark" aria-hidden="true"></div><div class="brand">Word Garden <span lang="fa" dir="rtl">باغِ واژه‌ها</span></div></header>
-<nav aria-label="Pages"><a href="index.html">Word Garden</a><a href="privacy.html" aria-current="page">Privacy</a><a href="support.html">Support</a></nav>
-<h1>Privacy policy</h1>
-<p class="updated">Last updated December 8, 2026</p>
-<section><h2>In short</h2><p>Word Garden collects no personal information. There are no accounts, no ads, no analytics and no tracking. Everything your child does in the game stays on this iPad.</p></section>
-<section><h2>What stays on this iPad</h2><p>To work, the game keeps a few things in its own storage on this device: the child&#x27;s first name if you type one in, the age band, the chosen character, sound and play-time settings, stickers and stars, today&#x27;s play time, the Farsi words heard in the last seven days, and pictures saved in the coloring garden. We never receive any of it. If this iPad is backed up to iCloud or a computer, Apple&#x27;s backup may include this storage, under Apple&#x27;s own privacy policy.</p></section>
-<section><h2>What we do not do</h2><p>We do not ask for an email address, a phone number or a location. The game does not use the camera, the microphone, contacts or photos. It contains no advertising, no third-party analytics or tracking code, and no social features. Nothing your child types, draws or says is sent anywhere.</p></section>
-<section><h2>Internet</h2><p>The game plays fully offline. It connects to the internet only through Apple&#x27;s App Store, to show plan prices, make a purchase, restore one, and check whether a subscription is active.</p></section>
-<section><h2>Purchases</h2><p>Subscriptions are sold and handled by Apple. We never see your name, Apple Account or payment details. The game only learns from Apple whether a subscription is active, so it can open the locked games. Manage or cancel a subscription in the iPad&#x27;s Settings › your name › Subscriptions.</p></section>
-<section><h2>Children</h2><p>Word Garden is made for children aged 2 to 6. Purchases, links that leave the game, the rating prompt and these grown-up settings all sit behind a parent gate. Because we collect no personal information from children or anyone else, there is nothing for us to share, sell or hand over.</p></section>
-<section><h2>Deleting data</h2><p>In Settings › Child you can clear the stickers, stars and word list, and delete saved pictures. Deleting the app removes everything it kept on this iPad.</p></section>
-<section><h2>Changes</h2><p>If this policy changes, the new version appears here with a new date. We will not start collecting personal information without updating this policy first.</p></section>
-<section><h2>Contact</h2><p>Questions about privacy: see <a href="support.html">Support</a>.</p></section>
 
-<footer>Word Garden is a Farsi word game for children aged 2 to 6. This site has no cookies, no scripts and no tracking.</footer>
+<section class="page-hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Privacy policy</span>
+      <h1>Your child's play stays on your iPad.</h1>
+      <p class="lead">We built Word Garden to collect nothing. Here is exactly what that means. Last updated December 8, 2026.</p>
+      <div class="glance"><span>No personal data</span><span>No ads</span><span>No tracking</span><span>No accounts</span><span>Works offline</span></div>
+    </div>
+    <img src="assets/ladybug-think.webp" alt="">
+  </div>
+</section>
+<div class="wrap doc">
+  <aside class="toc" aria-label="On this page"><b>On this page</b><a href="#p1">In short</a><a href="#p2">What stays on this iPad</a><a href="#p3">What we do not do</a><a href="#p4">Internet</a><a href="#p5">Purchases</a><a href="#p6">Children</a><a href="#p7">Deleting data</a><a href="#p8">Changes</a><a href="#p9">Contact</a></aside>
+  <article><section id="p1"><h2><span class="n">1</span>In short</h2><p>Word Garden collects no personal information. There are no accounts, no ads, no analytics and no tracking. Everything your child does in the game stays on this iPad.</p></section><section id="p2"><h2><span class="n">2</span>What stays on this iPad</h2><p>To work, the game keeps a few things in its own storage on this device: the child&#x27;s first name if you type one in, the age band, the chosen character, sound and play-time settings, stickers and stars, today&#x27;s play time, the Farsi words heard in the last seven days, and pictures saved in the coloring garden. We never receive any of it. If this iPad is backed up to iCloud or a computer, Apple&#x27;s backup may include this storage, under Apple&#x27;s own privacy policy.</p></section><section id="p3"><h2><span class="n">3</span>What we do not do</h2><p>We do not ask for an email address, a phone number or a location. The game does not use the camera, the microphone, contacts or photos. It contains no advertising, no third-party analytics or tracking code, and no social features. Nothing your child types, draws or says is sent anywhere.</p></section><section id="p4"><h2><span class="n">4</span>Internet</h2><p>The game plays fully offline. It connects to the internet only through Apple&#x27;s App Store, to show plan prices, make a purchase, restore one, and check whether a subscription is active.</p></section><section id="p5"><h2><span class="n">5</span>Purchases</h2><p>Subscriptions are sold and handled by Apple. We never see your name, Apple Account or payment details. The game only learns from Apple whether a subscription is active, so it can open the locked games. Manage or cancel a subscription in the iPad&#x27;s Settings › your name › Subscriptions.</p></section><section id="p6"><h2><span class="n">6</span>Children</h2><p>Word Garden is made for children aged 2 to 6. Purchases, links that leave the game, the rating prompt and these grown-up settings all sit behind a parent gate. Because we collect no personal information from children or anyone else, there is nothing for us to share, sell or hand over.</p></section><section id="p7"><h2><span class="n">7</span>Deleting data</h2><p>In Settings › Child you can clear the stickers, stars and word list, and delete saved pictures. Deleting the app removes everything it kept on this iPad.</p></section><section id="p8"><h2><span class="n">8</span>Changes</h2><p>If this policy changes, the new version appears here with a new date. We will not start collecting personal information without updating this policy first.</p></section><section id="p9"><h2><span class="n">9</span>Contact</h2><p>Questions about privacy: see <a href="support.html">Support</a>.</p></section></article>
+</div>
+
 </main>
+<footer>
+  <div class="grass" aria-hidden="true"><svg viewBox="0 0 1440 40" preserveAspectRatio="none"><path fill="currentColor" d="M0 40 L0 26 L24 12 L48 26 L72 12 L96 26 L120 12 L144 26 L168 12 L192 26 L216 12 L240 26 L264 12 L288 26 L312 12 L336 26 L360 12 L384 26 L408 12 L432 26 L456 12 L480 26 L504 12 L528 26 L552 12 L576 26 L600 12 L624 26 L648 12 L672 26 L696 12 L720 26 L744 12 L768 26 L792 12 L816 26 L840 12 L864 26 L888 12 L912 26 L936 12 L960 26 L984 12 L1008 26 L1032 12 L1056 26 L1080 12 L1104 26 L1128 12 L1152 26 L1176 12 L1200 26 L1224 12 L1248 26 L1272 12 L1296 26 L1320 12 L1344 26 L1368 12 L1392 26 L1416 12 L1440 26 L1440 40Z"/></svg></div>
+  <div class="wrap">
+    <div class="about">
+      <a class="brand" href="index.html"><img src="assets/ladybug-wave.webp" alt="" width="46" height="46">Word Garden</a>
+      <p style="margin-top:12px;max-width:26em">A Farsi word game for children aged 2 to 6, made for families who want their little ones to grow up hearing Farsi.</p>
+    </div>
+    <div><h4>Explore</h4><a href="index.html">Home</a><a href="index.html#games">Games</a><a href="index.html#families">For families</a></div>
+    <div><h4>Help</h4><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="https://apps.apple.com/account/subscriptions">Manage subscription</a></div>
+    <div class="fine"><span>© 2026 Word Garden. All rights reserved.</span><span>No cookies, no scripts, no tracking on this site.</span></div>
+  </div>
+</footer>
 </body>
 </html>
